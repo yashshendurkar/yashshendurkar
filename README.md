@@ -43,8 +43,8 @@ Here are some ideas to get you started:
 
 ### 💻 Coding Profiles
 
-- LeetCode: [My LeetCode Profile](YOUR_LEETCODE_LINK)
-- LinkedIn: [Connect with me](YOUR_LINKEDIN_LINK)
+- LeetCode: [My LeetCode Profile](https://leetcode.com/u/GzgR6DCmZX/)
+- LinkedIn: [Connect with me](www.linkedin.com/in/yash-shendurkar-3b4106379)
 
 ### 📊 GitHub Statistics
 
