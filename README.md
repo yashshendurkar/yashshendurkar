@@ -99,7 +99,7 @@ Airport simulation & management dashboard with real-time visual rendering.
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white)
 
-🔗 [View Repository](https://github.com/yashshendurkar/Aerodesk_Project.git)
+🔗 [View Repository](https://github.com/yashshendurkar/Aerodesk_Project)
 
 </td>
 <td width="50%" valign="top">
@@ -125,7 +125,7 @@ Responsive website showcasing my skills, projects, certifications and achievemen
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-🔗 [View Repository](https://github.com/yashshendurkar/portfolio.git)
+🔗 [View Repository](https://github.com/yashshendurkar/portfolio)
 
 </td>
 <td width="50%" valign="top">
@@ -160,6 +160,16 @@ IoT-based system that helps patients stay on track with healthcare and medicine 
   <img src="https://img.shields.io/badge/Cisco-Virtual%20Internship-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-Essentials%201%20%26%202-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Prompt-Engineering-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
+</p>
+
+---
+
+## 🧩 LeetCode Stats
+
+<p align="center">
+  <a href="https://leetcode.com/u/GzgR6DCmZX/">
+    <img src="https://leetcard.jacoblin.cool/GzgR6DCmZX?theme=dark&font=Fira%20Code&ext=heatmap" />
+  </a>
 </p>
 
 ---
@@ -199,6 +209,14 @@ IoT-based system that helps patients stay on track with healthcare and medicine 
 </p>
 
 <div align="center">
+
+### ⭐ Thanks for visiting! If you like my work, drop a star on my repos.
+
+**Let's Learn • Build • Innovate • Grow Together 🚀**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:70a5fd,100:1a1b27&height=120&section=footer" width="100%" />
+
+</div>
 
 ### ⭐ Thanks for visiting! If you like my work, drop a star on my repos.
 
