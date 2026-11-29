@@ -99,7 +99,7 @@ Airport simulation & management dashboard with real-time visual rendering.
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=flat-square&logo=opengl&logoColor=white)
 
-🔗 [View Repository](https://github.com/yashshendurkar)
+🔗 [View Repository](https://github.com/yashshendurkar/Aerodesk_Project.git)
 
 </td>
 <td width="50%" valign="top">
