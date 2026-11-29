@@ -125,7 +125,7 @@ Responsive website showcasing my skills, projects, certifications and achievemen
 ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JS](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-🔗 [View Repository](https://github.com/yashshendurkar)
+🔗 [View Repository](https://github.com/yashshendurkar/portfolio.git)
 
 </td>
 <td width="50%" valign="top">
